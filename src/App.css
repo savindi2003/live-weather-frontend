@@ -1,0 +1,43 @@
+body {
+  font-family: 'Quicksand', sans-serif;
+}
+
+/* ප්‍රධාන වීඩියෝ container එක */
+.fixed-background-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* පසුබිම් වීඩියෝව සඳහා */
+.background-video {
+  /* වීඩියෝව තිරය පුරා පිරවීමට */
+  min-width: 100%;
+  min-height: 100%;
+  
+  /* අන්තර්ගතය මතට වීඩියෝව විශාල වීම වැලැක්වීමට (Maintain aspect ratio) */
+  width: auto;
+  height: auto;
+  
+  /* තිරයේ මැදට තැබීමට */
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  
+  /* අන්තර්ගතයට පිටුපසින් තැබීමට */
+  z-index: -2; 
+}
+
+/* අන්තර්ගතය සඳහා වන Overlay එක */
+.content-overlay {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  /* z-index එකක් දෙන්න (උදා: z-index: 1), එවිට එය වීඩියෝවට උඩින් පෙන්වයි */
+  z-index: 1; 
+  /* වීඩියෝවට ඉහලින් පෙන්වීමට අවශ්‍ය නම්, මෙයට ද පසුබිම් වර්ණයක් (rgba) දිය හැකිය */
+}
