@@ -28,3 +28,10 @@ It displays weather information for the **user's live location** and also allows
 | HTML, CSS | React Router|
 
 ---
+
+## 🖥️ Backend Setup
+
+Backend code is implemented in **Node.js** and hosted in a separate repository:
+
+https://github.com/savindi2003/live-weather-backend.git
+
